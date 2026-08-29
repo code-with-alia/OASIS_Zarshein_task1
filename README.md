@@ -4,7 +4,7 @@ A modern and elegant **jewelry landing page** designed for Zarshein Jewels. The 
 
 ## 🌐 Live Demo
 
-**Live Demo:** ().
+**Live Demo:** (https://code-with-alia.github.io/OASIS_Zarshein_task1/).
 
 ## 📌 About The Project
 
